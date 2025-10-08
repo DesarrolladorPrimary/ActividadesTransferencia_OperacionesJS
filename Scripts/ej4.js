@@ -16,7 +16,7 @@ Requerimiento:
 
 
 // --- ENTRADA ---
-// Declaramos cada nota como constante (no cambiarán durante la ejecución)
+// Declaramos cada nota como constante 
 const nota1 = 4.5;  // Primera calificación del aprendiz
 const nota2 = 3.8;  // Segunda calificación del aprendiz
 const nota3 = 2.9;  // Tercera calificación del aprendiz
